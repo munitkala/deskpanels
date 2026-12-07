@@ -2,6 +2,12 @@
 
 Versions follow [Semantic Versioning](https://semver.org).
 
+## 1.2.0 - 2026-12-07
+
+- 24 wallpapers in 4K, 16 of them drawn from mathematics: fractals, attractors, tilings
+- Crisper, more natural stars in the night skies
+- A newly connected monitor now gets your wallpaper instead of staying blank
+
 ## 1.1.0 - 2026-12-07
 
 - 16 new built-in wallpapers, drawn for DeskPanels
