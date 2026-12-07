@@ -3,15 +3,15 @@
 <h3 align="center">Turn a messy desktop into one you love looking at.</h3>
 
 <p align="center">
-  <a href="https://munitkala.github.io/deskpanels/"><img alt="US$2.99 once" src="https://img.shields.io/badge/price-US%242.99%20once-7C8CFF?style=for-the-badge"></a>
+  <a href="https://apps.microsoft.com/detail/9P8DGQXGVCF4"><img alt="US$2.99 once" src="https://img.shields.io/badge/price-US%242.99%20once-7C8CFF?style=for-the-badge"></a>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-1f2330?style=for-the-badge">
   <img alt="Works offline" src="https://img.shields.io/badge/works-offline-1f2330?style=for-the-badge">
   <img alt="No subscription" src="https://img.shields.io/badge/subscription-none-1f2330?style=for-the-badge">
 </p>
 
 <!-- BUY -->
-<h3 align="center">🚀 Launching soon for US$2.99</h3>
-<p align="center">⭐ <b>Star</b> this page and choose <b>Watch &gt; Custom &gt; Releases</b> to hear the moment it's out.</p>
+<h3 align="center"><a href="https://apps.microsoft.com/detail/9P8DGQXGVCF4">Get DeskPanels from the Microsoft Store</a></h3>
+<p align="center">Try it <b>free for 7 days</b>, then US$2.99 once.</p>
 <!-- /BUY -->
 
 ---
@@ -56,7 +56,7 @@
 
 ## Questions
 
-<details><summary><b>Is it really $2.99?</b></summary><br>Yes: US$2.99, once. No subscription, no ads, no account in the app.</details>
+<details><summary><b>Is it really $2.99?</b></summary><br>Yes: free for 7 days, then US$2.99, once. No subscription, no ads, no account in the app. The Store shows the price in your currency.</details>
 
 <details><summary><b>What do I need?</b></summary><br>Windows 10 or 11, 64-bit. No administrator rights, and nothing else to install.</details>
 
@@ -66,7 +66,7 @@
 
 <details><summary><b>Does it collect data?</b></summary><br>No. Your settings stay on your PC.</details>
 
-<details><summary><b>Why does setup say "unknown publisher"?</b></summary><br>The installer is not code-signed yet. Only run a copy you got from the official link on this page.</details>
+<details><summary><b>Where do I get it?</b></summary><br>Only from the <a href="https://apps.microsoft.com/detail/9P8DGQXGVCF4">Microsoft Store</a>, which also keeps it up to date.</details>
 
 Something else? [Ask here](https://github.com/munitkala/deskpanels/issues/new/choose).
 
@@ -76,4 +76,4 @@ Something else? [Ask here](https://github.com/munitkala/deskpanels/issues/new/ch
 
 ---
 
-<sub>© 2026 munitkala. All rights reserved. [Licence agreement](EULA.txt) · [Privacy](PRIVACY.md) · [Third-party notices](THIRD-PARTY-NOTICES.md). App names and icons on the desktops shown are made up. Windows is a trademark of Microsoft Corporation; DeskPanels is not affiliated with Microsoft.<br>Built with some help from AI.</sub>
+<sub>© 2026 SoonToBe. All rights reserved. [Licence agreement](EULA.txt) · [Privacy](PRIVACY.md) · [Third-party notices](THIRD-PARTY-NOTICES.md). App names and icons on the desktops shown are made up. Windows is a trademark of Microsoft Corporation; DeskPanels is not affiliated with Microsoft.<br>Built with some help from AI.</sub>

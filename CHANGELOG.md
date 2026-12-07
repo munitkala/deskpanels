@@ -2,6 +2,10 @@
 
 Versions follow [Semantic Versioning](https://semver.org).
 
+## 1.3.0 - 2026-12-07
+
+- Now on the [Microsoft Store](https://apps.microsoft.com/detail/9P8DGQXGVCF4), with a 7-day free trial
+
 ## 1.2.0 - 2026-12-07
 
 - 24 wallpapers in 4K, 16 of them drawn from mathematics: fractals, attractors, tilings

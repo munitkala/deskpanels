@@ -3,7 +3,7 @@ DESKPANELS LICENCE AGREEMENT
 Please read this first. By installing, buying or using DeskPanels
 (the "App") you agree to it. If you don't agree, don't install the App.
 
-"We" and "us" mean munitkala, the owner of the App. "You" means the person
+"We" and "us" mean SoonToBe, the owner of the App. "You" means the person
 installing it.
 
 1. LICENCE
@@ -66,4 +66,4 @@ guardian agree for you. You must follow the export and other laws that apply to
 you. If part of this agreement can't be enforced, the rest still applies. This is
 the whole agreement between us about the App.
 
-Copyright (c) 2026 munitkala. All rights reserved.
+Copyright (c) 2026 SoonToBe. All rights reserved.
