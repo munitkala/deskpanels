@@ -22,7 +22,7 @@
 
 - **Find anything instantly.** Shortcuts live in neat sections, not in a pile.
 - **Make it yours.** Wallpaper, taskbar, icons and widgets, all in one sleek app.
-- **Pay once.** US$1. No subscription, no ads, no account.
+- **Pay once.** US$2.99. No subscription, no ads, no account.
 - **Private.** Works fully offline. Your data never leaves your PC.
 
 ## One app, every look
