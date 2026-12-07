@@ -1,0 +1,12 @@
+name: Bug
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: What you did and what you expected.}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: DeskPanels and Windows versions, description: DeskPanels' version is on its Help page.}
+    validations: {required: true}

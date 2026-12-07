@@ -1,0 +1,21 @@
+# Changelog
+
+Versions follow [Semantic Versioning](https://semver.org).
+
+## 1.1.0 - 2026-12-07
+
+- 16 new built-in wallpapers, drawn for DeskPanels
+- New Start button
+- Setup now shows the licence agreement
+- Fixed: DeskPanels could close once by itself after an update
+
+## 1.0.0 - 2026-12-07
+
+First version.
+
+- Desktop sections: drag, resize, roll up, sort, rules and folder portals
+- New dark app window: tabs in a ribbon you can pin, pages that slide in with their own picture
+- Gallery of 16 built-in wallpapers
+- Taskbar, Start menu, clock, focus timer, notes, system and network monitors
+- Undo history and shareable presets
+- Offline installer, with nothing else to download

@@ -1,0 +1,69 @@
+DESKPANELS LICENCE AGREEMENT
+
+Please read this before installing. By ticking the box and installing DeskPanels
+(the "App") you agree to it. If you don't agree, don't install the App.
+
+"We" and "us" mean munitkala, the owner of the App. "You" means the person
+installing it.
+
+1. LICENCE
+The App is licensed, not sold. Once you have paid for it, you may install and
+use it on the Windows computers you own or control, for personal or work use.
+The licence is yours alone, and lasts unless it ends under section 9.
+
+2. WHAT YOU MAY NOT DO
+You may not share, upload, resell, rent or sublicense the App; change it or make
+works based on it; or decompile or reverse engineer it, except where the law says
+you may regardless of this agreement. The built-in pictures come with the App and
+may not be sold or redistributed separately.
+
+3. WHAT THE APP DOES TO YOUR COMPUTER
+The App changes how your desktop and taskbar look and behave. At your request it
+can also move, rename and delete files and shortcuts. Keep backups of anything
+that matters to you. You are responsible for how you use the App.
+
+4. NO WARRANTY
+THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OR CONDITION OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE AND NON-INFRINGEMENT. We don't promise that the App will be free of
+errors, will work on every computer, or will keep working after a Windows update.
+
+5. LIMIT OF LIABILITY
+TO THE FULLEST EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR ANY LOSS OR DAMAGE
+ARISING FROM THE APP OR FROM BEING UNABLE TO USE IT, INCLUDING LOST OR DAMAGED
+FILES, DATA, PROFITS OR BUSINESS, DAMAGE TO A COMPUTER, OR ANY INDIRECT, SPECIAL,
+INCIDENTAL OR CONSEQUENTIAL LOSS, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE)
+OR OTHERWISE, EVEN IF WE WERE TOLD IT COULD HAPPEN. IF WE ARE FOUND LIABLE ANYWAY,
+THE MOST WE WILL OWE YOU IN TOTAL IS THE AMOUNT YOU PAID FOR THE APP.
+
+6. YOUR RESPONSIBILITY
+To the fullest extent the law allows, if someone makes a claim against us because
+you misused the App or broke this agreement, you will cover the resulting costs.
+
+7. YOUR LEGAL RIGHTS
+Some places don't allow some of the limits above. Nothing in this agreement takes
+away consumer rights, or removes liability, that the law says can't be taken away
+or removed.
+
+8. OTHER PEOPLE'S SOFTWARE
+The App includes Microsoft's .NET runtime and Windows components, which keep their
+own terms (see THIRD-PARTY-NOTICES.md and the dotnet-*.txt files in the App's
+folder). Sections 2, 4, 5 and 6 also protect Microsoft and the other suppliers of
+those parts, as far as their parts are concerned. Microsoft gives no support or
+warranty for the App, and you must not work around technical limits in its parts.
+
+9. ENDING
+You may end this agreement at any time by uninstalling the App. It ends by itself
+if you break it, and you must then uninstall the App. Sections 4 to 8 continue.
+
+10. PRIVACY AND PAYMENT
+The App doesn't send us your data. Payments, taxes and refunds are handled by the
+store you bought it from, under that store's terms.
+
+11. GENERAL
+You must be old enough to agree to this where you live, or have a parent or
+guardian agree for you. You must follow the export and other laws that apply to
+you. If part of this agreement can't be enforced, the rest still applies. This is
+the whole agreement between us about the App.
+
+Copyright (c) 2026 munitkala. All rights reserved.

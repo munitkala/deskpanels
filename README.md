@@ -1,0 +1,79 @@
+<p align="center"><a href="https://munitkala.github.io/deskpanels/"><img src="docs/img/hero.jpg" alt="DeskPanels: your desktop, finally tidy"></a></p>
+
+<h3 align="center">Turn a messy Windows desktop into one you love looking at.</h3>
+
+<p align="center">
+  <a href="https://munitkala.github.io/deskpanels/"><img alt="US$1 once" src="https://img.shields.io/badge/price-US%241%20once-7C8CFF?style=for-the-badge"></a>
+  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-1f2330?style=for-the-badge">
+  <img alt="Works offline" src="https://img.shields.io/badge/works-offline-1f2330?style=for-the-badge">
+  <img alt="No subscription" src="https://img.shields.io/badge/subscription-none-1f2330?style=for-the-badge">
+</p>
+
+<!-- BUY -->
+<h3 align="center">🚀 Launching soon for US$1</h3>
+<p align="center">⭐ <b>Star</b> this page and choose <b>Watch &gt; Custom &gt; Releases</b> to hear the moment it's out.</p>
+<!-- /BUY -->
+
+---
+
+<p align="center"><img src="docs/img/tour.gif" alt="A tour of the DeskPanels app" width="760"></p>
+
+## Why DeskPanels
+
+- **Find anything instantly.** Shortcuts live in neat sections, not in a pile.
+- **Make it yours.** Wallpaper, taskbar, icons and widgets, all in one sleek app.
+- **Pay once.** US$1. No subscription, no ads, no account.
+- **Private.** Works fully offline. Your data never leaves your PC.
+
+## One app, every look
+
+| | |
+|:---:|:---:|
+| ![Neon desktop](docs/img/desktop-neon.jpg) | ![Aurora desktop](docs/img/desktop-aurora.jpg) |
+| ![Galaxy desktop](docs/img/desktop.jpg) | ![Moonlit desktop](docs/img/desktop-peaks.jpg) |
+
+## What you get
+
+| | |
+|---|---|
+| **Sections** | Group shortcuts by work, play or anything you like. Drag, resize, roll up, or let rules file new ones for you. |
+| **Wallpapers** | 16 original dark wallpapers, or your own on each monitor. Slideshow, day and night, blur and dim. |
+| **Taskbar** | Dock it on any edge or float it. Any size, colour or transparency. |
+| **Widgets** | Clock, focus timer, sticky notes, system and network monitors. |
+| **Activity** | See at a glance what is open, what is hiding in the background and what you never use. |
+| **Undo everything** | Every change can be undone. Save whole layouts and switch in one click. |
+
+## 16 original wallpapers included
+
+![The 16 wallpapers](docs/img/wallpapers.jpg)
+
+## Simple by design
+
+| | |
+|:---:|:---:|
+| ![Look](docs/img/look.jpg) | ![Widgets](docs/img/widgets.jpg) |
+| ![Sections](docs/img/sections.jpg) | ![Taskbar](docs/img/taskbar.jpg) |
+
+## Questions
+
+<details><summary><b>Is it really $1?</b></summary><br>Yes: US$1, once. No subscription, no ads, no account in the app.</details>
+
+<details><summary><b>What do I need?</b></summary><br>Windows 10 or 11, 64-bit. No administrator rights, and nothing else to install.</details>
+
+<details><summary><b>Does it work offline?</b></summary><br>Yes. Once installed it needs no connection at all.</details>
+
+<details><summary><b>Will it mess up my desktop?</b></summary><br>Your files stay where they are. Switch back to the normal desktop in one click, or uninstall any time.</details>
+
+<details><summary><b>Does it collect data?</b></summary><br>No. Your settings stay on your PC.</details>
+
+<details><summary><b>Why does Windows say "unknown publisher"?</b></summary><br>The installer is not code-signed yet. Only run a copy you got from the official link on this page.</details>
+
+Something else? [Ask here](https://github.com/munitkala/deskpanels/issues/new/choose).
+
+## Like it?
+
+⭐ **Star this repo** and share it with a friend whose desktop needs help.
+
+---
+
+<sub>© 2026 munitkala. All rights reserved. [Licence agreement](EULA.txt) · [Privacy](PRIVACY.md) · [Third-party notices](THIRD-PARTY-NOTICES.md). App names and icons on the desktops shown are made up. Windows is a trademark of Microsoft Corporation; DeskPanels is not affiliated with Microsoft.</sub>
